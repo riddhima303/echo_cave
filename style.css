@@ -1,0 +1,10 @@
+
+  body{margin:0;padding:12px;background:#04070d;color:#cfe8ef;font:15px Verdana,sans-serif;text-align:center}
+  #wrap{position:relative;max-width:680px;margin:auto}
+  canvas{width:100%;background:#000;border:1px solid #1d3a4a}
+  button{font:inherit;margin:4px;padding:8px 14px;background:#7fe7ff;color:#04070d;border:0;border-radius:4px}
+  button:disabled{opacity:.4}
+  #shop{position:absolute;inset:0;background:#04070df2;overflow:auto;padding:10px}
+  #shop[hidden]{display:none}
+  #shop button{display:block;width:90%;margin:6px auto}
+ 

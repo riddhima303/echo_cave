@@ -1,6 +1,17 @@
 <!DOCTYPE html>
-<canvas id="game" style="background:#000"></canvas>
-<br>
-<button id="mic">Use my voice</button>
-<span id="msg"></span>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Cave</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Echo Cave</h1>
+<div id="hud"></div>
+<div id="wrap"><canvas id="c" width="680" height="440"></canvas><div id="shop" hidden></div></div>
+<p>Move: arrows or WASD. Clap: Space. Decoy: Q. Restart level: R.</p>
+<button id="mic">Use my voice</button> <span id="msg"></span>
 <script src="game.js"></script>
+</body>
+</html>
